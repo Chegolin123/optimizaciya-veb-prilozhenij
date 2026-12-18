@@ -5,15 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>О проекте — RemontAkt</title>
   <meta name="description" content="Как устроен RemontAkt: инструмент для контроля выполнения работ, отслеживания оплат и актов.">
-  <meta name="keywords" content="RemontAkt, Ремонт, Дизайн, скрытые работы, строительство, стройка, ">
+  <meta name="keywords" content="RemontAkt, контроль работ, акты, ремонт, строительство, прораб, заказчик">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://chegolin123.github.io/optimizaciya-veb-prilozhenij/about.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Визитка - RemontAkt">
+  <meta property="og:site_name" content="RemontAkt">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="О проекте — RemontAkt">
   <meta property="og:description" content="Зачем нужен RemontAkt, как он устроен и на чём сделан.">
-  <meta property="og:image" content="images/hero.png">
+  <meta property="og:url" content="https://chegolin123.github.io/optimizaciya-veb-prilozhenij/about.html">
+  <meta property="og:image" content="https://chegolin123.github.io/optimizaciya-veb-prilozhenij/images/hero.png">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2X7Q9K4M1P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2X7Q9K4M1P');
+  </script>
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(114243564, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114243564" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+  <!-- /Yandex.Metrika counter -->
 </head>
 <body>
   <header>
-    <h1>RemontAkt</h1>
+    <p>RemontAkt</p>
     <nav>
       <ul>
         <li><a href="index.html">Главная</a></li>
@@ -24,15 +51,17 @@
   </header>
 
   <main>
-    <h1>О проекте</h1> <!-- второй h1 -->
-    <p>RemontAkt - платформа для компаний и частных масетров, позволяющая контролировать выполнение работ</p>
+    <h1>О проекте</h1>
+    <p>RemontAkt — платформа для компаний и частных мастеров, позволяющая контролировать выполнение работ.</p>
 
-    <img src="images/hero.png" alt="" width="900" height="486">
-                                <!-- пустой alt -->
+    <img src="images/hero.png" alt="Первый экран сайта RemontAkt: «Работа закрывается актом, а не отметкой»" width="900" height="486">
 
     <section>
       <h2>Как это устроено</h2>
-      <p>Исполнитель ведёт объекты и этапы, рабочие отмечают выход в табеле, каждая фотография получает хэш SHA-256. Когда этап закрыт, из выполненных работ собирается тело акта, оно подписывается ключом Ed25519, а заказчик подписывает акт по ссылке с телефона.</p>
+      <h3>Фиксация работ на объекте</h3>
+      <p>Исполнитель ведёт объекты и этапы, рабочие отмечают выход в табеле, каждая фотография получает хэш SHA-256.</p>
+      <h3>Закрытие этапа актом</h3>
+      <p>Когда этап закрыт, из выполненных работ собирается тело акта, оно подписывается ключом Ed25519, а заказчик подписывает акт по ссылке с телефона.</p>
     </section>
 
     <section>
@@ -47,7 +76,10 @@
 
     <section>
       <h2>Роли в системе</h2>
-      <p>Собственник видит деньги по договорам, прораб выпускает акты, рабочий отмечается в табеле, частный мастер ведёт объекты сам, а заказчик подписывает акт без аккаунта.</p>
+      <h3>Собственник и прораб</h3>
+      <p>Собственник видит деньги по договорам, прораб выпускает акты.</p>
+      <h3>Рабочий и заказчик</h3>
+      <p>Рабочий отмечается в табеле, частный мастер ведёт объекты сам, а заказчик подписывает акт без аккаунта.</p>
     </section>
   </main>
 
